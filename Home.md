@@ -7,10 +7,10 @@ Ngoài ra còn có một số hack lớn trên Internet đã được chuyển �
 Các chức năng cần được thực hiện
 Chúng tôi xuất bản một dữ liệu std_mss :: Kiểu chuỗi từ phía PC với chủ đề pc_to_stm32. MCU đăng ký chủ đề và xuất bản dữ liệu thông qua chủ đề stm32_to_pc.
 
-Bước di chuyển
-1. Đầu tiên chúng tôi xây dựng một dự án CUBEMX
+Các bước thực hiện
+1. Xây dựng một dự án với CUBEMX
 ![1](https://github.com/annhan/rosserial/blob/master/20181205222133258.png)
-2.Chọn mô hình chip của bạn, vi điều khiển của tôi là F103ZET6
+2.Chọn loại chip
 ![2](https://github.com/annhan/rosserial/blob/master/2.png)
 3.Cài đặt phần cứng RCC, SYS, TIM2, USART
 ![3](https://github.com/annhan/rosserial/blob/master/3.png)
@@ -26,20 +26,33 @@ Bước di chuyển
 ![9](https://github.com/annhan/rosserial/blob/master/9.png)
 
 7.Bật interrup UART
+
 ![10](https://github.com/annhan/rosserial/blob/master/10.png)
 ![11](https://github.com/annhan/rosserial/blob/master/11.png)
+
 8. Thông Số của project
+
 ![12](https://github.com/annhan/rosserial/blob/master/12.png)
 ![13](https://github.com/annhan/rosserial/blob/master/13.png)
 ![14](https://github.com/annhan/rosserial/blob/master/14.png)
+
 9.Click OK->CUBEMX sẽ tạo ra dự án, nhưng đừng vội mở, hayz nhấn close trước.
+
 ![15](https://github.com/annhan/rosserial/blob/master/15.png)
+
 10. Sao chép RosLibs vào thư mục dự án. Thư mục này được tạo bởi quá trình chuyển arduino. Nó lưu trữ các loại tin nhắn khác nhau của ROS, thuận tiện cho chúng tôi gọi sau. Mục đích của việc chuyển này là để Những loại dữ liệu có thể được gọi trực tiếp. Thư mục này có thể được lấy từ các tập tin tôi chia sẻ, hoặc tham khảo trang web chính thức của hướng dẫn Arduino.
+
 ![16](https://github.com/annhan/rosserial/blob/master/16.png)
+
 11.Tạo ba tệp trong thư mục MDK-ARM.
+
 ![17](https://github.com/annhan/rosserial/blob/master/17.png)
-12. Thêm các tệp vào dự án
+
+12. Thêm các tệp vào project
+
 ![18](https://github.com/annhan/rosserial/blob/master/18.png)
 ![19](https://github.com/annhan/rosserial/blob/master/19.png)
+
 13. Nếu thêm thành công thì project sẽ xuất hiện các file này như hình.
+
 ![20](https://github.com/annhan/rosserial/blob/master/20.png)
